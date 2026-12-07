@@ -70,7 +70,7 @@ flocky.average([1, 4, 2, -4, 0])
 // -> 0.6
 ```
 
-<sup>[Source](./src/average/average.ts) • Minify: 77 B • Minify & GZIP: 79 B<sup>
+<sup>[Source](./src/average/average.ts) • Minify: 75 B • Minify & GZIP: 77 B<sup>
 
 ### chunk(array, size)
 
@@ -136,7 +136,7 @@ const func = () => console.log('Heavy processing happening')
 const debouncedFunc = flocky.debounce(func, 250)
 ```
 
-<sup>[Source](./src/debounce/debounce.ts) • Minify: 131 B • Minify & GZIP: 113 B<sup>
+<sup>[Source](./src/debounce/debounce.ts) • Minify: 129 B • Minify & GZIP: 112 B<sup>
 
 ### duplicates(array, identity?)
 
@@ -156,7 +156,7 @@ flocky.duplicates(input, (element) => element.id)
 // -> [{ id: 1, a: 2 }, { id: 1, a: 4 }]
 ```
 
-<sup>[Source](./src/duplicates/duplicates.ts) • Minify: 277 B • Minify & GZIP: 147 B<sup>
+<sup>[Source](./src/duplicates/duplicates.ts) • Minify: 271 B • Minify & GZIP: 145 B<sup>
 
 ### escapeRegExp(string)
 
@@ -232,7 +232,7 @@ flocky.hash({id: 'AAA', name: 'BBB'})
   - https://github.com/whitequark/murmurhash3-js/blob/master/murmurhash3.js
 </details>
 
-<sup>[Source](./src/hash/hash.ts) • [Benchmark](./src/hash/BENCHMARK.md) • Minify: 552 B • Minify & GZIP: 332 B<sup>
+<sup>[Source](./src/hash/hash.ts) • [Benchmark](./src/hash/BENCHMARK.md) • Minify: 554 B • Minify & GZIP: 334 B<sup>
 
 ### identifier()
 
@@ -289,7 +289,7 @@ memoizedFunc(1, 2)
   with some improvements for variadic performance and additional support for a TTL based cache.
 </details>
 
-<sup>[Source](./src/memoize/memoize.ts) • [Benchmark](./src/memoize/BENCHMARK.md) • Minify: 962 B • Minify & GZIP: 441 B<sup>
+<sup>[Source](./src/memoize/memoize.ts) • [Benchmark](./src/memoize/BENCHMARK.md) • Minify: 956 B • Minify & GZIP: 439 B<sup>
 
 ### min(array)
 
@@ -323,7 +323,7 @@ flocky.percentile([90, 85, 65, 72, 82, 96, 70, 79, 68, 84], 0.9)
 // -> 90.6
 ```
 
-<sup>[Source](./src/percentile/percentile.ts) • Minify: 217 B • Minify & GZIP: 156 B<sup>
+<sup>[Source](./src/percentile/percentile.ts) • Minify: 215 B • Minify & GZIP: 154 B<sup>
 
 ### pick(object, keys)
 
@@ -351,7 +351,7 @@ await flocky.promisePool([
 // -> [1, 2, 3, 4]
 ```
 
-<sup>[Source](./src/promisePool/promisePool.ts) • Minify: 182 B • Minify & GZIP: 142 B<sup>
+<sup>[Source](./src/promisePool/promisePool.ts) • Minify: 180 B • Minify & GZIP: 142 B<sup>
 
 ### promiseTimeout(promise, timeoutMs)
 
@@ -366,7 +366,7 @@ await flocky.promiseTimeout(Promise.resolve(1), 10)
 // -> 1
 ```
 
-<sup>[Source](./src/promiseTimeout/promiseTimeout.ts) • Minify: 305 B • Minify & GZIP: 181 B<sup>
+<sup>[Source](./src/promiseTimeout/promiseTimeout.ts) • Minify: 301 B • Minify & GZIP: 179 B<sup>
 
 ### random(lower, upper, float?)
 
@@ -477,7 +477,7 @@ Return a promise that waits for `ms` milliseconds before resolving.
 await flocky.sleep(25)
 ```
 
-<sup>[Source](./src/sleep/sleep.ts) • Minify: 73 B • Minify & GZIP: 78 B<sup>
+<sup>[Source](./src/sleep/sleep.ts) • Minify: 71 B • Minify & GZIP: 76 B<sup>
 
 ### slugify(string)
 
@@ -499,7 +499,7 @@ flocky.sum([1, 4, 2, -4, 0])
 // -> 3
 ```
 
-<sup>[Source](./src/sum/sum.ts) • Minify: 60 B • Minify & GZIP: 67 B<sup>
+<sup>[Source](./src/sum/sum.ts) • Minify: 58 B • Minify & GZIP: 65 B<sup>
 
 ### throttle(func, wait)
 
@@ -511,7 +511,7 @@ const func = () => console.log('Heavy processing happening')
 const throttledFunc = flocky.throttle(func, 250)
 ```
 
-<sup>[Source](./src/throttle/throttle.ts) • Minify: 209 B • Minify & GZIP: 156 B<sup>
+<sup>[Source](./src/throttle/throttle.ts) • Minify: 207 B • Minify & GZIP: 155 B<sup>
 
 ### toMap(array, key, target?)
 
@@ -544,7 +544,7 @@ flocky.toMap(
 // -> { Stanley: 64, Juliet: 57, Alex: 19 }
 ```
 
-<sup>[Source](./src/toMap/toMap.ts) • Minify: 95 B • Minify & GZIP: 95 B<sup>
+<sup>[Source](./src/toMap/toMap.ts) • Minify: 93 B • Minify & GZIP: 92 B<sup>
 
 ### unflatten(object)
 
@@ -575,7 +575,7 @@ flocky.unique(input, (element) => element.id)
 // -> [{ id: 1, a: 1 }, { id: 2, a: 3 }]
 ```
 
-<sup>[Source](./src/unique/unique.ts) • [Benchmark](./src/unique/BENCHMARK.md) • Minify: 238 B • Minify & GZIP: 153 B<sup>
+<sup>[Source](./src/unique/unique.ts) • [Benchmark](./src/unique/BENCHMARK.md) • Minify: 234 B • Minify & GZIP: 150 B<sup>
 
 <!-- END GENERATED FROM FILES -->
 <!-- prettier-ignore-end -->

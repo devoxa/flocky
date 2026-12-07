@@ -7,6 +7,11 @@ async function promiseWithDuration<T>(value: T, duration: number): Promise<T> {
   return value
 }
 
+async function rejectionWithDuration(error: Error, duration: number): Promise<never> {
+  await sleep(duration)
+  throw error
+}
+
 describe('promiseTimeout', () => {
   test('runs the promise without hitting the timeout (resolve)', async () => {
     const start = new Date()
@@ -24,23 +29,18 @@ describe('promiseTimeout', () => {
   })
 
   test('runs the promise without hitting the timeout (reject)', async () => {
-    let error: unknown
+    let error: Error | undefined
 
     const start = new Date()
     try {
-      await promiseTimeout(
-        new Promise<void>(async (_, reject) => {
-          await sleep(100)
-          reject('Oh no')
-        }),
-        30_000
-      )
+      await promiseTimeout(rejectionWithDuration(new Error('Oh no'), 100), 30_000)
     } catch (err) {
+      if (!(err instanceof Error)) throw err
       error = err
     }
     const end = new Date()
 
-    expect(error).toEqual('Oh no')
+    expect(error?.message).toEqual('Oh no')
     expectApproximateDuration(start, end, 100)
   })
 

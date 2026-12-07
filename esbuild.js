@@ -6,9 +6,10 @@ build({
   entryPoints: ['./src/index.ts'],
   outfile: 'dist/index.js',
   format: 'cjs',
+  platform: 'node',
   bundle: true,
   sourcemap: true,
-  target: 'node20.9',
+  target: 'node24',
 }).catch(() => process.exit(1))
 
 // Output the es modules files

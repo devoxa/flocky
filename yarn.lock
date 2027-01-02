@@ -2741,10 +2741,10 @@ file-entry-cache@^8.0.0:
   dependencies:
     flat-cache "^4.0.0"
 
-filesize@10.1.6:
-  version "10.1.6"
-  resolved "https://registry.yarnpkg.com/filesize/-/filesize-10.1.6.tgz#31194da825ac58689c0bce3948f33ce83aabd361"
-  integrity sha512-sJslQKU2uM33qH5nqewAwVB2QgR6w1aMNsYUp3aN5rMRyXEwJGmZvaWzeJFNTOXWlHQyBFCWrdj3fV/fsTOX8w==
+filesize@11.0.46:
+  version "11.0.46"
+  resolved "https://registry.yarnpkg.com/filesize/-/filesize-11.0.46.tgz#3ebe24a578728a2ae2611aabfd3cce79696eec13"
+  integrity sha512-ETwZeHVzaz0ZiB3SsMycJy2tOQb3OVb7fN8lDKkUBi/ZZNeoe6rTa7xSb9PWXen6NmKftyZb8SNFdH7381mEMw==
 
 fill-range@^7.0.1:
   version "7.0.1"
